@@ -1,0 +1,36 @@
+{
+  "massages": [
+    {
+      "id": "suedois",
+      "title": "Massage Suédois",
+      "image": "https://lapausehygge.fr/wp-content/uploads/2020/06/i101526-.webp",
+      "description": "Les techniques du massage suédois visent principalement la masse musculaire et les articulations. Il est composé de différentes familles de manoeuvres spécifiques à l'objectif du soin. Un massage réussit se doit d'être englobant et élaborré selon les besoins du cliet.",
+      "duration": "60-90-120 minutes",
+      "price": "90$-120$-140$"
+    },
+    {
+      "id": "detente",
+      "title": "Massage de détente",
+      "image": "https://www.spa-nord.com/wp-content/uploads/2020/06/young-woman-enjoying-massage-in-spa-salon_t20_Qzm14y.jpg",
+      "description": "Un massage doux et apaisant pour évacuer le stress et se relaxer profondément.",
+      "duration": "60 minutes",
+      "price": "75$"
+    },
+    {
+      "id": "therapeutique",
+      "title": "Massage thérapeutique",
+      "image": "https://www.tanden-medecinechinoise.fr/wp-content/uploads/2021/05/tuina-tanden-coaching.jpg",
+      "description": "Massage ciblé pour soulager les tensions musculaires et les douleurs spécifiques.",
+      "duration": "90 minutes",
+      "price": "100$"
+    },
+    {
+      "id": "deep",
+      "title": "Deep Tissue",
+      "image": "https://i.ytimg.com/vi/zdyRPzPQrFw/maxresdefault.jpg",
+      "description": "Massage en profondeur pour traiter les tensions chroniques et les nœuds musculaires.",
+      "duration": "75 minutes",
+      "price": "95$"
+    }
+  ]
+}
