@@ -154,7 +154,6 @@ html, body {
 } 
 
 .hero {
-  height: 100vh;
   background-image: url("https://pub-static.fotor.com/assets/bg/c29b82e6-4f99-43b4-ac6c-edf333a8b5c8.jpg");
   background-size: cover;
   background-position: center;
@@ -163,12 +162,24 @@ html, body {
   justify-content: center;
   align-items: center;
   color: white;
-  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
-  height: 600px;
+  text-shadow: 2px 4px 8px rgba(0, 0, 0, 0.7);
+  height: 100vh;
 }
-
+@font-face {
+  font-family: vogue;
+  src: url("src/assets/Vogue.ttf");
+}
+@font-face {
+  font-family: braven;
+  src: url("src/assets/BravenRegular.otf");
+}
+@font-face {
+  font-family: timeless;
+  src: url("src/assets/Timeless.ttf");
+}
 .hero h1 {
-  font-size: 5em;
+  font-size: 10em;
+  font-family: timeless;
 }
 .hero-subtitle {
   display: flex;
@@ -179,17 +190,17 @@ html, body {
 }
 .hero .separatorV {
   width: 6px;
-  height: 100px;
+  height: 150px;
   background-color: #f88ad2;
   margin-left:calc(22%);
 }
 .hero h2 {
-  font-size: 3em;
+  font-size: 5em;
   margin-bottom: 15px;
 }
 
 .hero p {
-  font-size: 1.5em;
+  font-size: 2em;
   max-width: 600px;
 }
 
@@ -200,25 +211,26 @@ html, body {
   color:#525786
 }
 .masso h2 {
-  font-size: 2em;
+  font-size: 3em;
   margin-bottom: 10px;
 } 
 .masso .separator {
-  width: 100px;
+  width: 15rem;
   height: 4px;
   background-color: #d48ce2;
   margin: 20px auto;
 }
 
 .masso p {
-  font-size: 1.1em;
+  font-size: 1.5em;
   line-height: 1.6;
-  max-width: 800px;
+  max-width: 1000px;
   margin: 0 auto;
 }
 
 .processus-masso {
-  background-color: #ffffff;
+  background-image: url("src/assets/bgProcessusMasso.png");
+  background-size: cover;
   padding: 50px;
   text-align: center;
   color: #525786;
@@ -233,13 +245,13 @@ html, body {
   margin-bottom: 10px;
 }
 .processus-masso .separator {
-  width: 100px;
+  width: 15rem;
   height: 4px;
   background-color: #96709e;
   margin: 20px auto;
 }
 .processus-masso p {
-  font-size: 1.1em;
+  font-size: 1.5em;
   line-height: 1.6;
   max-width: 800px;
   margin: 0 auto;
@@ -341,17 +353,19 @@ html, body {
 }
 
 .services {
-  /*background-image: url("https://image.slidesdocs.com/responsive-images/background/pink-flowers-watercolor-nature-simple-floral-powerpoint-background_58c487484c__960_540.jpg");*/
-  background-color: #f1afbd;
-  background-size:cover;
-  background-position: center;
+  background-image: url("src/assets/bgServices.png");
+  background-size: 130%;
+  background-position: center top;
+  background-repeat: no-repeat;
+  background-attachment: local;
   padding: 50px;
-  margin-top:100px ;
+  margin-top: 100px;
   text-align: center;
-  color:#525786;   
+  color: #525786;
   display: flex;
   justify-content: space-between;
   flex-direction: column;
+  min-height: 75vh;
 }
 
 .services-hero {
@@ -440,7 +454,8 @@ html, body {
   background-color: rgba(212, 140, 226, 0.2);
   margin:1.5rem;
   width:40rem;
-  height:50rem;
+  height:auto;
+
   display: flex;
   justify-content: center;
 }
@@ -487,6 +502,45 @@ html, body {
   margin: 20px auto;
 }
 
+.familles-manoeuvres, .sequence-massage, .bienfaits-specifiques {
+  list-style-type: disc;
+  padding-left: 20px;
+  display:flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.sequence-massage ol , .familles-manoeuvres ul, .bienfaits-specifiques ul {
+  padding-left: 20px;
+}
+
+ .btn-show-more {
+  color:#332d2d;
+  background-color: transparent;
+  border: none;
+  font-style: italic;
+  cursor: pointer;
+}
+.btn-show-more:hover {
+  text-decoration: underline;
+}
+.details-massage {
+  display: flex;
+  gap: 2rem;
+  margin-top: 2rem;
+  justify-content: space-between;
+}
+.bouton-massage {
+  background: rgb(212, 140, 226);
+  border: none;
+  padding: 10px 20px;
+  color: #332d2d;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-weight: 500;
+  cursor: pointer;
+}
+
 /* ============= RESPONSIVE DESIGN ============= */
 
 /* Tablet (768px - 1024px) */
@@ -530,6 +584,8 @@ html, body {
     margin-left: 0;
   }
 }
+
+
 
 /* Mobile (320px - 768px) */
 @media (max-width: 768px) {

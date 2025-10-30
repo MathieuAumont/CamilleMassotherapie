@@ -2,7 +2,7 @@ export default function Apropos() {
     return (
         <div className="apropos">
             <div className="apropos-img">
-                <img src="https://www.kinatex.com/wp-content/uploads/2024/08/CamilleChancerel-600x770.jpg" 
+                <img src="src/assets/camilleBioFleur.png" 
                 alt="Camille Chancerel"/>
             </div>
             <div className="bio">
